@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mis Rifas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎉 Rifas Disponibles 🎉</h1>
+      <p>Los números marcados en rojo ya fueron vendidos.</p>
+    </header>
+
+    <main>
+      <section class="rifa">
+        <img src="img/ninja.jpg" alt="" />
+        <h2>🎁 Licuadora Ninja</h2>
+        <p>$100 por boleto</p>
+
+        <div class="contador">
+          Vendidos: <span id="ninja-vendidos">0</span> | Disponibles:
+          <span id="ninja-disponibles">30</span>
+        </div>
+
+        <div id="ninja-grid" class="grid"></div>
+      </section>
+
+      <section class="rifa">
+        <img src="img/audifonos.jpg" alt="" />
+        <h2>🎧 Sony WH-CH520</h2>
+        <p>$50 por boleto</p>
+
+        <div class="contador">
+          Vendidos: <span id="sony-vendidos">0</span> | Disponibles:
+          <span id="sony-disponibles">25</span>
+        </div>
+
+        <div id="sony-grid" class="grid"></div>
+      </section>
+
+      <section class="rifa">
+        <img src="img/alexa.jpg" alt="" />
+        <h2>🔊 Echo Dot</h2>
+        <p>$60 por boleto</p>
+
+        <div class="contador">
+          Vendidos: <span id="echo-vendidos">0</span> | Disponibles:
+          <span id="echo-disponibles">30</span>
+        </div>
+
+        <div id="echo-grid" class="grid"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
